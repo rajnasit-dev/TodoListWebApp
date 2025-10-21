@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+  min-height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(216, 184, 143);
+  font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    text-align: center;
+    margin:20px;
+    color: white;
+}
+
+
+.container {
+  background: #191919;
+  border-radius: 15px;
+  padding: 20px;
+  width: 60vw;
+  max-width: 60vw;
+  margin: 100px auto;
+}
+
+form{
+    width: 100%;
+    display: flex;
+}
+
+#input{
+    font-size: 1em;
+    flex: 1;
+    height: 3em;
+    padding-left: 10px;
+    outline: none;
+    border-radius: 15px 0 0 15px;
+    border: none;
+    transition: 0.3s;
+}
+
+#input:active{
+    transform: scaleY(0.9);
+}
+
+#btn{
+    font-size: 1em;
+    background-color: blueviolet;
+    color: white;
+    font-weight: bolder;
+    padding: 5px 15px;
+    height: 3em;
+    border-radius: 0 15px 15px 0;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn:hover{
+    background-color: rgb(235, 76, 76);
+    border: none;
+}
+#btn:active{
+    transform: scale(0.9);
+}
+
+.todo-container{
+    margin-top: 20px;
+}
+
+.todo-container div{
+    display: flex;
+    margin: 20px 0;
+}
+
+.todo{
+    flex: 1;
+    font-size: 20px;
+    padding: 8px;
+    background: white;
+    width: 100%;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+}
+
+.complete-btn{
+    margin-left: 5px;
+    max-height: 2em;
+    background: rgb(101, 101, 225);
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 1px 10px;
+    font-size: larger;
+    color:white;
+    cursor:pointer;
+    transition: 0.1s;
+}
+
+.complete-btn:hover{
+    background: #2967d1;
+}
+
+.complete-btn:active{
+    transform: scale(0.9);
+}
+
+.delete-btn{
+    margin-left: 5px;
+    max-height: 2em;
+    background: rgb(183, 45, 33);
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 1px 10px;
+    font-size: larger;
+    color:white;
+    cursor:pointer;
+    transition: 0.1s;
+}
+
+.delete-btn:hover{
+    background: hsl(0, 72%, 61%);
+}
+
+.delete-btn:active{
+    transform: scale(0.9);
+}
